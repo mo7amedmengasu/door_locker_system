@@ -1,0 +1,5 @@
+CONTROL_ECU/Debug/*
+CONTROL_ECU/Settings/*
+HMI_ECU/Debug/*
+HMI_ECU/Settings/*
+.trunck/*
